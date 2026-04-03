@@ -1,0 +1,10 @@
+{
+    "skip_lines": 0,
+    "header_line": null,
+    "delimiter": "spaces",
+    "lat_field": "latitude",
+    "lon_field": "longitude",
+    "alt_field": "altitude",
+    "alt_units": "feet",
+    "comment_char": "#"
+}
